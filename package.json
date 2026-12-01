@@ -1,57 +1,57 @@
 {
-    "name": "iobroker.hekr",
-    "version": "0.0.6",
-    "description": "Adapter for Hekr Wisen Elro Apps",
-    "author": {
-        "name": "TA2k",
-        "email": "tombox2020@gmail.com"
-    },
-    "homepage": "https://github.com/TA2k/ioBroker.hekr",
-    "license": "MIT",
-    "keywords": [
-        "hekr",
-        "wisen",
-        "elro"
-    ],
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/TA2k/ioBroker.hekr"
-    },
-    "dependencies": {
-        "@iobroker/adapter-core": "^3.2.2",
-        "axios": "^1.7.7",
-        "dgram": "^1.0.1",
-        "json-bigint": "^1.0.0",
-        "wss": "^3.3.4"
-    },
-    "devDependencies": {
-        "@alcalzone/release-script": "^2.2.2",
-      "@iobroker/testing": "^5.0.0",
+  "name": "iobroker.hekr",
+  "version": "0.0.6",
+  "description": "Adapter for Hekr Wisen Elro Apps",
+  "author": {
+    "name": "TA2k",
+    "email": "tombox2020@gmail.com"
+  },
+  "homepage": "https://github.com/TA2k/ioBroker.hekr",
+  "license": "MIT",
+  "keywords": [
+    "hekr",
+    "wisen",
+    "elro"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TA2k/ioBroker.hekr"
+  },
+  "dependencies": {
+    "@iobroker/adapter-core": "^3.2.2",
+    "axios": "^1.7.7",
+    "dgram": "^1.0.1",
+    "json-bigint": "^1.0.0",
+    "wss": "^3.3.4"
+  },
+  "devDependencies": {
+    "@alcalzone/release-script": "^2.2.2",
+    "@iobroker/testing": "^6.3.4",
     "@types/node": "^22.7.5",
     "eslint": "^8.57.1",
     "typescript": "~5.6.3"
-    },
-    "main": "main.js",
-    "files": [
-        "admin{,/!(src)/**}/!(tsconfig|tsconfig.*).json",
-        "admin{,/!(src)/**}/*.{html,css,png,svg,jpg,js}",
-        "lib/",
-        "www/",
-        "io-package.json",
-        "LICENSE",
-        "main.js"
-    ],
-    "scripts": {
-        "test:js": "mocha --config test/mocharc.custom.json \"{!(node_modules|test)/**/*.test.js,*.test.js,test/**/test!(PackageFiles|Startup).js}\"",
-        "test:package": "mocha test/package --exit",
-        "test:unit": "mocha test/unit --exit",
-        "test:integration": "mocha test/integration --exit",
-        "test": "npm run test:js && npm run test:package",
-        "check": "tsc --noEmit -p tsconfig.check.json",
-        "lint": "eslint"
-    },
-    "bugs": {
-        "url": "https://github.com/TA2k/ioBroker.hekr/issues"
-    },
-    "readmeFilename": "README.md"
+  },
+  "main": "main.js",
+  "files": [
+    "admin{,/!(src)/**}/!(tsconfig|tsconfig.*).json",
+    "admin{,/!(src)/**}/*.{html,css,png,svg,jpg,js}",
+    "lib/",
+    "www/",
+    "io-package.json",
+    "LICENSE",
+    "main.js"
+  ],
+  "scripts": {
+    "test:js": "mocha --config test/mocharc.custom.json \"{!(node_modules|test)/**/*.test.js,*.test.js,test/**/test!(PackageFiles|Startup).js}\"",
+    "test:package": "mocha test/package --exit",
+    "test:unit": "mocha test/unit --exit",
+    "test:integration": "mocha test/integration --exit",
+    "test": "npm run test:js && npm run test:package",
+    "check": "tsc --noEmit -p tsconfig.check.json",
+    "lint": "eslint"
+  },
+  "bugs": {
+    "url": "https://github.com/TA2k/ioBroker.hekr/issues"
+  },
+  "readmeFilename": "README.md"
 }
